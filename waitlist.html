@@ -1,0 +1,314 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>
+<title>Solken — Únete a la waitlist</title>
+<meta name="description" content="Únete a la waitlist de Solken Agent: tu copiloto BIM que conecta Revit, OPUS, MS Project y Power BI en una sola fuente de verdad." />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Solken Agent — Únete a la waitlist" />
+<meta property="og:description" content="Las obras se salen de presupuesto cuando los datos no se hablan entre sí. Entra a la waitlist de Solken Agent." />
+<meta property="og:image" content="https://solkenbim.com/assets/img/og-image.png" />
+<meta property="og:url" content="https://solkenbim.com/waitlist.html" />
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap">
+
+<style>
+  :root {
+    --bg:        #F6F4F0;
+    --bg-card:   #FFFFFF;
+    --fg:        #1A1816;
+    --fg-muted:  #6B6560;
+    --accent:    #C97C4B;
+    --accent-lt: #F0E4D8;
+    --border:    #E2DDD7;
+    --green:     #2D7A4F;
+    --green-lt:  #E6F4ED;
+
+    --font-display: 'DM Serif Display', Georgia, serif;
+    --font-body:    'DM Sans', system-ui, sans-serif;
+
+    --r: 8px;
+    --max: 720px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:        #181614;
+      --bg-card:   #231F1C;
+      --fg:        #F0EDE8;
+      --fg-muted:  #9A9390;
+      --accent:    #D98F5C;
+      --accent-lt: #2E1F12;
+      --border:    #312B27;
+      --green:     #4CAF78;
+      --green-lt:  #0F2A1C;
+      color-scheme: dark;
+    }
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.65;
+    margin: 0;
+    padding-inline: 20px;
+    padding-block: 56px 80px;
+  }
+
+  .wrap { max-width: var(--max); margin-inline: auto; }
+
+  .site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block-end: 48px;
+  }
+  .wordmark {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    letter-spacing: .02em;
+    color: var(--fg);
+    text-decoration: none;
+  }
+  .wordmark span { color: var(--accent); }
+  .back-link {
+    font-size: .85rem;
+    color: var(--fg-muted);
+    text-decoration: none;
+  }
+  .back-link:hover { color: var(--fg); }
+
+  .intro { padding-block-end: 40px; border-bottom: 1px solid var(--border); margin-block-end: 40px; }
+  .eyebrow {
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-block-end: 16px;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 6vw, 3rem);
+    font-weight: 400;
+    line-height: 1.15;
+    text-wrap: balance;
+    margin: 0 0 20px;
+  }
+  h1 em { font-style: italic; color: var(--accent); }
+  .intro-body { font-size: 1.05rem; color: var(--fg-muted); max-width: 58ch; margin: 0 0 12px; }
+  .intro-body.small { font-size: .95rem; }
+
+  /* DEMO */
+  .demo { margin-block-end: 48px; }
+  .demo-frame {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: var(--r);
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .demo-play {
+    width: 64px; height: 64px;
+    border-radius: 999px;
+    background: var(--accent);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .demo-play::after {
+    content: '';
+    width: 0; height: 0;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    border-left: 20px solid #fff;
+    margin-left: 5px;
+  }
+  .demo-caption { position: absolute; bottom: 14px; left: 16px; font-size: .8rem; color: var(--fg-muted); }
+  .demo-note { font-size: .85rem; color: var(--fg-muted); margin-top: 12px; }
+
+  /* FORM */
+  .section-label {
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--fg-muted);
+    margin: 0 0 20px;
+  }
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--r);
+    padding: 28px;
+  }
+  label { display: block; font-size: .85rem; color: var(--fg-muted); margin-bottom: 6px; }
+  input, select {
+    width: 100%;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    padding: 12px 14px;
+    border-radius: var(--r);
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--fg);
+    margin-bottom: 16px;
+  }
+  input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  button.submit {
+    width: 100%;
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 14px;
+    border-radius: var(--r);
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer;
+  }
+  button.submit:hover { opacity: .92; }
+  button.submit:disabled { opacity: .6; cursor: default; }
+
+  .success { text-align: center; padding: 20px 0; }
+  .success-mark { font-size: 2.4rem; color: var(--green); margin-bottom: 8px; }
+  .success h2 { font-family: var(--font-display); font-weight: 400; font-size: 1.6rem; margin: 0 0 8px; }
+  .success p { color: var(--fg-muted); margin: 0; }
+
+  .plans-note { margin-block-start: 32px; font-size: .9rem; color: var(--fg-muted); text-align: center; }
+  .plans-note a { color: var(--accent); }
+
+  footer {
+    margin-block-start: 56px;
+    padding-block-start: 24px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: .8rem;
+    color: var(--fg-muted);
+  }
+  footer a { color: var(--fg-muted); }
+
+  [hidden] { display: none !important; }
+</style>
+
+<div class="wrap">
+
+  <header class="site-header">
+    <span class="wordmark">Sol<span>k</span>en™</span>
+    <a class="back-link" href="https://solkenbim.com/">← solkenbim.com</a>
+  </header>
+
+  <section class="intro">
+    <p class="eyebrow">Acceso anticipado · Solken Agent</p>
+    <h1>Tu obra, <em>respondida</em> en segundos</h1>
+    <p class="intro-body">Entra a tu panel, revisa presupuesto y avance, y pregúntale a tu obra lo que necesites. Solken conecta Revit, OPUS, MS&nbsp;Project y Power&nbsp;BI en una sola fuente de verdad — sin que tus datos salgan de tu equipo.</p>
+  </section>
+
+  <section class="demo">
+    <p class="section-label">Así se ve en acción</p>
+    <div class="demo-frame">
+      <div class="demo-play" aria-hidden="true"></div>
+      <span class="demo-caption">Clip de demo en vivo — próximamente</span>
+    </div>
+    <p class="demo-note">Grabado de una sesión real con el agente Solken conectado a un proyecto activo.</p>
+  </section>
+
+  <section id="waitlist">
+    <p class="section-label">Únete a la waitlist</p>
+
+    <div class="card">
+      <form id="waitlist-form">
+        <div id="form-fields">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" required>
+
+          <label for="correo">Correo</label>
+          <input id="correo" name="correo" type="email" required>
+
+          <label for="segmento">¿Cómo te describes?</label>
+          <select id="segmento" name="segmento">
+            <option>Estudiante</option>
+            <option selected>Arquitecto independiente</option>
+            <option>Despacho / constructora</option>
+          </select>
+
+          <button type="submit" class="submit" id="submit-btn">Unirme a la waitlist</button>
+        </div>
+
+        <div class="success" id="success-msg" hidden>
+          <div class="success-mark">✓</div>
+          <h2>Listo, estás en la waitlist</h2>
+          <p>Te avisamos en cuanto tu plan esté disponible. Gracias por el interés en Solken.</p>
+        </div>
+      </form>
+    </div>
+
+    <p class="plans-note">¿Quieres ver los planes y precios completos? <a href="servicios.html">Ver planes y precios →</a></p>
+  </section>
+
+  <footer>
+    <span>© 2026 Solken. Hecho en Morelia, México.</span>
+    <span>
+      <a href="privacidad.html">Aviso de privacidad</a> ·
+      <a href="terminos.html">Términos del servicio</a>
+    </span>
+  </footer>
+
+</div>
+
+<script>
+  // Reemplaza este placeholder por la URL "/exec" que te da Google Apps
+  // Script al publicar apps-script/waitlist-backend.gs (ver instrucciones
+  // dentro de ese archivo).
+  var SCRIPT_URL = 'REEMPLAZA_CON_TU_URL_DE_APPS_SCRIPT';
+
+  var form = document.getElementById('waitlist-form');
+  var fields = document.getElementById('form-fields');
+  var success = document.getElementById('success-msg');
+  var btn = document.getElementById('submit-btn');
+
+  // Origen del visitante, útil para distinguir tráfico de anuncio vs orgánico.
+  var params = new URLSearchParams(window.location.search);
+  var origen = params.get('utm_source') || params.get('origen') || 'directo';
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+
+    if (SCRIPT_URL.indexOf('REEMPLAZA_CON_TU_URL') === 0) {
+      alert('Falta conectar el formulario al backend (SCRIPT_URL en waitlist.html). Ver apps-script/waitlist-backend.gs.');
+      return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = 'Enviando…';
+
+    var body = new URLSearchParams({
+      nombre: document.getElementById('nombre').value,
+      correo: document.getElementById('correo').value,
+      segmento: document.getElementById('segmento').value,
+      origen: origen
+    });
+
+    fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: body })
+      .then(function () {
+        fields.hidden = true;
+        success.hidden = false;
+      })
+      .catch(function () {
+        btn.disabled = false;
+        btn.textContent = 'Unirme a la waitlist';
+        alert('No se pudo enviar. Intenta de nuevo en unos segundos.');
+      });
+  });
+</script>
+
+</body></html>
